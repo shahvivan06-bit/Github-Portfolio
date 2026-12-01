@@ -17,10 +17,22 @@
     "resume": ""
   },
   "stats": [
-    { "value": "2×", "label": "hackMISSO 2nd place finishes" },
-    { "value": "700+", "label": "Members in MISSO" },
-    { "value": "4×", "label": "Semesters on Dean's List" },
-    { "value": "40+", "label": "Industry events attended" }
+    {
+      "value": "2×",
+      "label": "hackMISSO 2nd place finishes"
+    },
+    {
+      "value": "700+",
+      "label": "Members in MISSO"
+    },
+    {
+      "value": "4×",
+      "label": "Semesters on Dean's List"
+    },
+    {
+      "value": "40+",
+      "label": "Industry events attended"
+    }
   ],
   "about": [
     "I'm a business student at the University of Houston's C.T. Bauer College of Business, focused on where finance, technology, and entrepreneurship meet.",
@@ -38,7 +50,12 @@
   "experience": [
     {
       "org": "Adobe",
-      "roles": [{ "title": "Student Ambassador", "dates": "Aug 2026 – Present" }],
+      "roles": [
+        {
+          "title": "Student Ambassador",
+          "dates": "Aug 2026 – Present"
+        }
+      ],
       "location": "Houston, TX",
       "bullets": [
         "Represent Adobe at the University of Houston, helping students discover and use Adobe's creative tools to bring their ideas to life."
@@ -46,7 +63,12 @@
     },
     {
       "org": "Capgemini",
-      "roles": [{ "title": "Insights & Data Launch Intern", "dates": "May 2026 – Aug 2026" }],
+      "roles": [
+        {
+          "title": "Insights & Data Launch Intern",
+          "dates": "May 2026 – Aug 2026"
+        }
+      ],
       "location": "",
       "bullets": [
         "Contributed to consulting projects in the Insights & Data practice spanning AI, user experience, and emerging technologies.",
@@ -56,9 +78,18 @@
     {
       "org": "MISSO (Management Information Systems Student Organization)",
       "roles": [
-        { "title": "Finance Officer", "dates": "Dec 2025 – Jul 2026" },
-        { "title": "Fundraising Officer", "dates": "Apr 2025 – Dec 2025" },
-        { "title": "Committee Member: Operations, Media & Professional Development", "dates": "Jan 2025 – Dec 2025" }
+        {
+          "title": "Finance Officer",
+          "dates": "Dec 2025 – Jul 2026"
+        },
+        {
+          "title": "Fundraising Officer",
+          "dates": "Apr 2025 – Dec 2025"
+        },
+        {
+          "title": "Committee Member: Operations, Media & Professional Development",
+          "dates": "Jan 2025 – Dec 2025"
+        }
       ],
       "location": "Houston, TX",
       "bullets": [
@@ -69,7 +100,12 @@
     },
     {
       "org": "Ted Bauer Leadership Certificate Program",
-      "roles": [{ "title": "Leadership Certificate Recipient", "dates": "Aug 2025 – Apr 2026" }],
+      "roles": [
+        {
+          "title": "Leadership Certificate Recipient",
+          "dates": "Aug 2025 – Apr 2026"
+        }
+      ],
       "location": "Houston, TX",
       "bullets": [
         "Completed a two-semester leadership development program through the C.T. Bauer College of Business.",
@@ -79,7 +115,12 @@
     },
     {
       "org": "Deloitte Digital",
-      "roles": [{ "title": "Salesforce Career Journey Participant", "dates": "Feb 2025 – Apr 2025" }],
+      "roles": [
+        {
+          "title": "Salesforce Career Journey Participant",
+          "dates": "Feb 2025 – Apr 2025"
+        }
+      ],
       "location": "Virtual",
       "bullets": [
         "Completed a six-week immersive program in Salesforce consulting and development.",
@@ -90,58 +131,119 @@
   "projects": [
     {
       "title": "In-Time Solutions",
-      "badge": "2nd Place · hackMISSO 2026",
-      "description": "A financial wellness platform concept that helps employees manage savings, debt, and benefits in one place, with clear, actionable guidance. Our team allocated a $180K simulated budget and delivered a polished prototype under competition deadlines.",
-      "tags": ["FinTech", "Product Design", "UI/UX", "Budgeting"],
+      "badge": "hackMISSO 2026 · 2nd Place",
+      "description": "A financial wellness platform that helps employees manage their personal and workplace finances, including savings, debt, and benefits, all in one place with clear, actionable guidance.",
+      "bullets": [
+        "Designed an intuitive, employee-focused interface for tracking savings, paying down debt, and understanding benefits.",
+        "Managed a $180,000 budget and allocated resources to deliver a polished prototype.",
+        "Analyzed the problem, designed the solution, and pitched it to judges under tight time constraints."
+      ],
+      "tags": [
+        "FinTech",
+        "Financial Wellness",
+        "UI/UX",
+        "Budgeting"
+      ],
       "links": []
     },
     {
       "title": "Customer Experience Platform",
-      "badge": "2nd Place · hackMISSO 2025",
-      "description": "A responsive, user-centered platform concept with real-time features that improve the customer journey across devices, developed as a scalable answer to a real-world business challenge.",
-      "tags": ["UI/UX", "Design Thinking", "Project Management"],
+      "badge": "hackMISSO 2025 · 2nd Place",
+      "description": "A responsive, customer-facing solution to a real-world business challenge, built to raise customer satisfaction through seamless navigation and real-time features across every device.",
+      "bullets": [
+        "Analyzed a real-world business challenge and developed a scalable solution to improve customer satisfaction.",
+        "Designed a responsive, user-centered interface with real-time features that improve the customer journey on any device.",
+        "Coordinated tasks and deliverables across the team to deliver on time under competition deadlines."
+      ],
+      "tags": [
+        "Customer Experience",
+        "UI/UX",
+        "Design Thinking",
+        "Project Management"
+      ],
       "links": []
-    },
-    {
-      "title": "AI & Emerging Tech Consulting",
-      "badge": "Capgemini · Insights & Data",
-      "description": "Consulting work during my Capgemini internship exploring how AI and emerging technologies can improve user experience and business outcomes.",
-      "tags": ["AI", "Consulting", "Research", "UX"],
-      "links": []
-    },
-    {
-      "title": "MISSO Budget & Finance",
-      "badge": "Finance Officer · MISSO",
-      "description": "Managed budgeting and expense tracking for a 700+ member student organization, coordinating with fellow officers to fund events and programs.",
-      "tags": ["Budgeting", "Financial Planning", "Excel"],
-      "links": []
-    },
-    {
-      "title": "This Portfolio",
-      "badge": "Built with Python",
-      "description": "A custom static site generator written in Python. One content file powers the entire page, and GitHub Actions republishes it automatically on every update.",
-      "tags": ["Python", "HTML/CSS", "GitHub Actions"],
-      "links": [{ "label": "View the code", "url": "https://github.com/shahvivan06-bit/Github-Portfolio" }]
     }
   ],
   "skills": [
-    { "group": "Analytics & Data", "items": ["Business Analytics", "Data Cleaning", "Power BI", "Microsoft Excel"] },
-    { "group": "Finance & Strategy", "items": ["Budgeting", "Financial Planning", "Resource Allocation", "Strategic Problem-Solving"] },
-    { "group": "Technology", "items": ["Salesforce", "Google Workspace with Gemini", "UI/UX Design", "AI Tools"] },
-    { "group": "Leadership", "items": ["Team Leadership", "Public Speaking", "Project Management", "Fundraising"] }
+    {
+      "group": "Analytics & Data",
+      "items": [
+        "Business Analytics",
+        "Data Cleaning",
+        "Power BI",
+        "Microsoft Excel"
+      ]
+    },
+    {
+      "group": "Finance & Strategy",
+      "items": [
+        "Budgeting",
+        "Financial Planning",
+        "Resource Allocation",
+        "Strategic Problem-Solving"
+      ]
+    },
+    {
+      "group": "Technology",
+      "items": [
+        "Salesforce",
+        "Google Workspace with Gemini",
+        "UI/UX Design",
+        "AI Tools"
+      ]
+    },
+    {
+      "group": "Leadership",
+      "items": [
+        "Team Leadership",
+        "Public Speaking",
+        "Project Management",
+        "Fundraising"
+      ]
+    }
   ],
   "certifications": [
-    { "name": "Ted Bauer Leadership Certificate", "issuer": "C.T. Bauer College of Business" },
-    { "name": "Power BI: Dashboards for Beginners", "issuer": "LinkedIn Learning" },
-    { "name": "Excel Essential Training (Microsoft 365)", "issuer": "LinkedIn Learning" },
-    { "name": "Gemini for Google Workspace", "issuer": "Google" },
-    { "name": "EY Audit Job Simulation", "issuer": "Forage" },
-    { "name": "CEO Excellence: The Six Mindsets of Exceptional Leaders", "issuer": "LinkedIn Learning" }
+    {
+      "name": "Ted Bauer Leadership Certificate",
+      "issuer": "C.T. Bauer College of Business"
+    },
+    {
+      "name": "Power BI: Dashboards for Beginners",
+      "issuer": "LinkedIn Learning"
+    },
+    {
+      "name": "Excel Essential Training (Microsoft 365)",
+      "issuer": "LinkedIn Learning"
+    },
+    {
+      "name": "Gemini for Google Workspace",
+      "issuer": "Google"
+    },
+    {
+      "name": "EY Audit Job Simulation",
+      "issuer": "Forage"
+    },
+    {
+      "name": "CEO Excellence: The Six Mindsets of Exceptional Leaders",
+      "issuer": "LinkedIn Learning"
+    }
   ],
   "honors": [
-    { "name": "Dean's List", "detail": "Every semester, Fall 2024 – Spring 2026" },
-    { "name": "Academic Scholarship", "detail": "Every semester, Fall 2024 – Spring 2026" },
-    { "name": "hackMISSO Case Competition, 2nd Place", "detail": "2025 & 2026" },
-    { "name": "MISSO Media Committee Member of the Semester", "detail": "Spring 2025" }
+    {
+      "name": "Dean's List",
+      "detail": "Every semester, Fall 2024 – Spring 2026"
+    },
+    {
+      "name": "Academic Scholarship",
+      "detail": "Every semester, Fall 2024 – Spring 2026"
+    },
+    {
+      "name": "hackMISSO Case Competition, 2nd Place",
+      "detail": "2025 & 2026"
+    },
+    {
+      "name": "MISSO Media Committee Member of the Semester",
+      "detail": "Spring 2025"
+    }
   ]
 }

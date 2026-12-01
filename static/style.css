@@ -144,7 +144,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .badge { color: var(--sig); margin-bottom: 10px; }
 .case h3 { font-size: clamp(1.9rem, 4.4vw, 3.4rem); letter-spacing: -0.045em; margin-bottom: 16px; transition: transform .4s cubic-bezier(.2,.8,.2,1); }
 .case:hover h3 { transform: translateX(8px); }
-.case-main > .dim { max-width: 62ch; }
+.case-desc { max-width: 62ch; font-size: 1.08rem; }
+.case-bul { max-width: 66ch; margin-bottom: 18px; }
 .tags { color: var(--dim); margin: 0; }
 .case-links { margin-top: 14px; }
 .case-img { grid-column: 2; width: 100%; max-width: 640px; border: 1px solid var(--line); filter: grayscale(.6); transition: filter .4s; }

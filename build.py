@@ -192,13 +192,16 @@ def work(c: dict) -> str:
             for l in p.get("links", [])
         )
         img = f'<img class="case-img" src="{e(p["image"])}" alt="" loading="lazy">' if p.get("image") else ""
+        bullets = "".join(f"<li>{e(b)}</li>" for b in p.get("bullets", []))
+        bullets = f'<ul class="bul case-bul">{bullets}</ul>' if bullets else ""
         items.append(f"""
     <article class="case">
       <span class="case-n mono">{i:02d}</span>
       <div class="case-main">
         <p class="mono badge">{e(p.get("badge", ""))}</p>
         <h3>{e(p["title"])}</h3>
-        <p class="dim">{e(p["description"])}</p>
+        <p class="case-desc">{e(p["description"])}</p>
+        {bullets}
         <p class="mono tags">{tags}</p>
         {f'<div class="case-links">{links}</div>' if links else ''}
       </div>
