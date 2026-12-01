@@ -132,17 +132,42 @@
     {
       "title": "In-Time Solutions",
       "badge": "hackMISSO 2026 · 2nd Place",
-      "description": "A financial wellness platform that helps employees manage their personal and workplace finances, including savings, debt, and benefits, all in one place with clear, actionable guidance.",
+      "description": "A personal and workplace financial wellness prototype that turns complex financial information into clear, actionable insights for employees.",
+      "challenge": "Employees often face financial stress that affects their productivity, focus, and overall well-being. Many struggle to manage personal and work-related finances, from budgeting and savings to debt and understanding workplace benefits. Our task was to design a solution that simplifies financial management and empowers employees to take action.",
+      "features": [
+        {
+          "name": "Dynamic financial health score",
+          "text": "Gives employees instant clarity on their overall financial wellness."
+        },
+        {
+          "name": "Progress tracking",
+          "text": "Monitors budgeting, savings, and debt goals over time."
+        },
+        {
+          "name": "Integrated benefits hub",
+          "text": "Helps employees make full use of their workplace financial resources."
+        },
+        {
+          "name": "Actionable guidance",
+          "text": "Personalized next steps toward better financial well-being."
+        },
+        {
+          "name": "Intuitive prototype interface",
+          "text": "A user-friendly design that demonstrates the platform's key features."
+        }
+      ],
       "bullets": [
-        "Designed an intuitive, employee-focused interface for tracking savings, paying down debt, and understanding benefits.",
+        "Placed 2nd at the hackMISSO Case Competition.",
         "Managed a $180,000 budget and allocated resources to deliver a polished prototype.",
-        "Analyzed the problem, designed the solution, and presented it to judges under tight time constraints."
+        "Worked with a diverse team to analyze, design, and present the solution under tight time constraints."
       ],
       "tags": [
-        "FinTech",
-        "Financial Wellness",
+        "Teamwork",
         "UI/UX",
-        "Teamwork"
+        "Strategic Planning",
+        "Budgeting",
+        "Communication",
+        "Presentation Skills"
       ],
       "links": []
     },
@@ -206,7 +231,8 @@
         "Budgeting",
         "Financial Planning",
         "Resource Allocation",
-        "Strategic Problem-Solving"
+        "Strategic Problem-Solving",
+        "Strategic Planning"
       ]
     },
     {
@@ -222,6 +248,7 @@
       "group": "Leadership",
       "items": [
         "Team Leadership",
+        "Communication",
         "Public Speaking",
         "Project Management",
         "Fundraising"

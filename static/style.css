@@ -216,3 +216,22 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 /* Certification / honor entries: name + issuer or detail underneath */
 .entry { display: flex; flex-direction: column; gap: 2px; }
 .entry .mono { font-size: .7rem; }
+
+/* Expandable case study inside a project */
+.cs { margin: 4px 0 20px; }
+.cs summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line-2); color: var(--text); transition: color .2s, border-color .2s; }
+.cs summary::-webkit-details-marker { display: none; }
+.cs summary::after { content: "+"; color: var(--sig); font-size: 1.1rem; line-height: 1; transition: transform .3s; }
+.cs summary:hover { color: var(--sig); border-color: var(--sig); }
+.cs[open] summary::after { transform: rotate(45deg); }
+.cs .t-close, .cs[open] .t-open { display: none; }
+.cs[open] .t-close { display: inline; }
+.cs-body { display: grid; grid-template-columns: 1fr 1.15fr; gap: 32px 48px; padding-top: 26px; animation: open .35s ease; }
+.cs-block > p:not(.k) { color: var(--dim); margin: 0; }
+.cs-block.wide { grid-column: 1 / -1; }
+.cs-block .case-bul { margin-bottom: 0; }
+.feats li { display: flex; flex-direction: column; gap: 2px; padding: 11px 0; border-top: 1px solid var(--line); }
+.feats li:first-child { border-top: 0; padding-top: 0; }
+.feats b { font-weight: 500; color: var(--text); }
+.feats span { color: var(--dim); font-size: .95rem; }
+@media (max-width: 760px) { .cs-body { grid-template-columns: 1fr; } }

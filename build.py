@@ -194,6 +194,25 @@ def work(c: dict) -> str:
         img = f'<img class="case-img" src="{e(p["image"])}" alt="" loading="lazy">' if p.get("image") else ""
         bullets = "".join(f"<li>{e(b)}</li>" for b in p.get("bullets", []))
         bullets = f'<ul class="bul case-bul">{bullets}</ul>' if bullets else ""
+
+        # Optional expandable case study: challenge, solution features, highlights.
+        feats = "".join(
+            f'<li><b>{e(f["name"])}</b><span>{e(f["text"])}</span></li>' for f in p.get("features", [])
+        )
+        blocks = []
+        if p.get("challenge"):
+            blocks.append(f'<div class="cs-block"><p class="mono k">The challenge</p><p>{e(p["challenge"])}</p></div>')
+        if feats:
+            blocks.append(f'<div class="cs-block"><p class="mono k">The solution</p><ul class="feats">{feats}</ul></div>')
+        if blocks:
+            if bullets:
+                blocks.append(f'<div class="cs-block wide"><p class="mono k">Highlights</p>{bullets}</div>')
+            body = (
+                '<details class="cs"><summary class="mono"><span class="t-open">Read the case study</span>'
+                f'<span class="t-close">Close case study</span></summary><div class="cs-body">{"".join(blocks)}</div></details>'
+            )
+        else:
+            body = bullets
         items.append(f"""
     <article class="case">
       <span class="case-n mono">{i:02d}</span>
@@ -201,7 +220,7 @@ def work(c: dict) -> str:
         <p class="mono badge">{e(p.get("badge", ""))}</p>
         <h3>{e(p["title"])}</h3>
         <p class="case-desc">{e(p["description"])}</p>
-        {bullets}
+        {body}
         <p class="mono tags">{tags}</p>
         {f'<div class="case-links">{links}</div>' if links else ''}
       </div>
