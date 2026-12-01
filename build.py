@@ -247,6 +247,12 @@ def contact(c: dict) -> str:
 def page(c: dict) -> str:
     name = e(c["name"])
     desc = e(c["headline"])
+    site = c.get("site_url", "").rstrip("/")
+    og_image = (
+        f'<meta property="og:image" content="{e(site)}/assets/og-image.png">\n'
+        '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
+        f'<meta property="og:url" content="{e(site)}/">\n<meta name="twitter:card" content="summary_large_image">\n'
+    ) if site else ""
     favicon = (
         "data:image/svg+xml,"
         "%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E"
@@ -264,7 +270,7 @@ def page(c: dict) -> str:
 <meta property="og:title" content="{name} · Portfolio">
 <meta property="og:description" content="{desc}">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0e0e0c">
+{og_image}<meta name="theme-color" content="#0e0e0c">
 <link rel="icon" href="{favicon}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
