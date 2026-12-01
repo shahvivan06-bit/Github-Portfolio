@@ -206,7 +206,6 @@
     ctx.beginPath(); ctx.arc(headX, hy, 3, 0, Math.PI * 2);
     ctx.fillStyle = `rgb(${SIG})`; ctx.fill();
     const chg = ((headV - pts[0]) / pts[0]) * 100;
-    window.__vsTicker = { v: headV, chg };
     tag(`${headV.toFixed(2)} ${chg >= 0 ? "▲" : "▼"}${Math.abs(chg).toFixed(2)}%`, W - 4, hy, `rgba(${SIG},0.92)`, BG, "right");
 
     // Trading-style crosshair that follows the mouse.
@@ -297,8 +296,8 @@
     requestAnimationFrame(step);
   };
 
-  // Menu links and the terminal button decode on hover.
-  document.querySelectorAll(".bar nav a, .term-btn").forEach((a) =>
+  // Menu links decode on hover.
+  document.querySelectorAll(".bar nav a").forEach((a) =>
     a.addEventListener("mouseenter", () => scramble(a, 450)));
 
   // Section labels, project badges and hero meta decode as they scroll into view.
@@ -309,183 +308,4 @@
     }, { threshold: 0.6 });
     targets.forEach((el) => io.observe(el));
   }
-})();
-
-// ============ Interactive terminal ============
-(() => {
-  const dlg = document.querySelector(".term");
-  const dataEl = document.getElementById("site-data");
-  if (!dlg || !dataEl || typeof dlg.showModal !== "function") {
-    document.querySelectorAll(".term-btn").forEach((b) => (b.hidden = true));
-    return;
-  }
-  let D;
-  try { D = JSON.parse(dataEl.textContent); } catch (_) { return; }
-
-  const body = dlg.querySelector(".term-body"), out = dlg.querySelector(".term-out");
-  const form = dlg.querySelector(".term-line"), input = dlg.querySelector(".term-input");
-  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const L = D.links || {};
-  const print = (html, cls = "") => {
-    const row = document.createElement("div");
-    row.className = `term-row ${cls}`;
-    row.innerHTML = html;
-    out.appendChild(row);
-    body.scrollTop = body.scrollHeight;
-  };
-  const btn = (cmd, label) => `<button type="button" class="term-cmd" data-cmd="${esc(cmd)}">${esc(label || cmd)}</button>`;
-  const link = (href, text) => `<a href="${esc(href)}"${href.startsWith("mailto:") ? "" : ' target="_blank" rel="noopener"'}>${esc(text)}</a>`;
-  const grid = (rows) => `<div class="term-grid">${rows.map(([a, b]) => `<span class="dim">${a}</span><span>${b}</span>`).join("")}</div>`;
-  const houston = () => new Intl.DateTimeFormat("en-US", { timeZone: "America/Chicago", dateStyle: "medium", timeStyle: "medium" }).format(new Date());
-
-  const go = (sel, after) => {
-    dlg.close();
-    const el = document.querySelector(sel);
-    if (!el) return;
-    el.scrollIntoView({ behavior: "smooth", block: "start" });
-    if (after) after(el);
-  };
-  const SECTIONS = { about: "#about", experience: "#experience", work: "#work", skills: "#skills", contact: "#contact", top: "#top" };
-
-  const COMMANDS = {
-    help: ["list commands", () => {
-      print(grid([
-        ["about", "who I am"], ["experience", "roles & leadership"], ["work", "case competitions"],
-        ["open &lt;n&gt;", "jump to a project & show its slides"], ["skills", "what I bring"], ["certs", "certifications"],
-        ["contact", "ways to reach me"], ["linkedin · email · github", "open a link"], ["ls · cd &lt;section&gt;", "navigate the page"],
-        ["ticker", "live chart price"], ["time", "Houston time"], ["clear", "clear the screen"], ["exit", "close (or press esc)"],
-      ]), "gap");
-      print(`<span class="dim">Tip: use ↑/↓ for history and Tab to autocomplete.</span>`, "gap");
-    }],
-    about: ["who I am", () => {
-      print(`<b>${esc(D.name)}</b> <span class="dim">· ${esc(D.location)}</span>`, "gap");
-      (D.headline || []).forEach((h) => print(esc(h)));
-      if (D.about && D.about[0]) print(`<span class="dim">${esc(D.about[0])}</span>`, "gap");
-      print(`Currently: ${(D.currently || []).map(esc).join(" <span class='sig'>/</span> ")}`, "gap");
-    }],
-    whoami: ["", () => print("visitor. But you're looking at <b>" + esc(D.name) + "</b>'s portfolio. Try " + btn("about"))],
-    experience: ["roles", () => {
-      print(grid((D.experience || []).map((j) => [esc(j.dates), `<b>${esc(j.title)}</b> <span class="dim">@ ${esc(j.org)}</span>`])), "gap");
-      print(btn("cd experience", "→ view on page"), "gap");
-    }],
-    work: ["projects", () => {
-      print(grid((D.projects || []).map((p, i) => [String(i + 1).padStart(2, "0"), `<b>${esc(p.title)}</b> <span class="sig">${esc(p.badge)}</span>`])), "gap");
-      print(`Type ${btn("open 1")} … ${btn("open " + (D.projects || []).length)} to see a deck.`, "gap");
-    }],
-    open: ["open a project", (args) => {
-      const n = parseInt(args[0], 10), cases = document.querySelectorAll(".case");
-      if (!n || n < 1 || n > cases.length) return print(`<span class="sig">usage:</span> open &lt;1-${cases.length}&gt;`);
-      print(`Opening <b>${esc(D.projects[n - 1].title)}</b>…`);
-      setTimeout(() => go(`.case:nth-of-type(${n})`, (el) => { const d = el.querySelector(".deck-wrap"); if (d) d.open = true; }), 350);
-    }],
-    skills: ["skills", () => print(grid((D.skills || []).map((g) => [esc(g.group), g.items.map(esc).join(" <span class='sig'>/</span> ")])), "gap")],
-    certs: ["certifications", () => {
-      print(`<b>${D.certs.count}</b> certifications. Featured:`, "gap");
-      D.certs.featured.forEach((x) => print(`  <span class="sig">▸</span> ${esc(x)}`));
-      print(btn("cd skills", "→ see all " + D.certs.count), "gap");
-    }],
-    awards: ["", () => (D.honors || []).forEach((h, i) => print(`<span class="dim">${String(i + 1).padStart(2, "0")}</span> ${esc(h)}`, i ? "" : "gap"))],
-    contact: ["contact", () => {
-      const rows = [];
-      if (L.email) rows.push(["email", link("mailto:" + L.email, L.email)]);
-      if (L.linkedin) rows.push(["linkedin", link(L.linkedin, L.linkedin.replace(/^https?:\/\/(www\.)?/, ""))]);
-      if (L.github) rows.push(["github", link(L.github, L.github.replace(/^https?:\/\//, ""))]);
-      print(grid(rows), "gap");
-    }],
-    linkedin: ["", () => { if (L.linkedin) { print("Opening LinkedIn…"); window.open(L.linkedin, "_blank", "noopener"); } }],
-    github: ["", () => { if (L.github) { print("Opening GitHub…"); window.open(L.github, "_blank", "noopener"); } }],
-    email: ["", () => { if (L.email) { print(`Opening a new email to <b>${esc(L.email)}</b>…`); location.href = "mailto:" + L.email; } }],
-    ls: ["", () => print(Object.keys(SECTIONS).filter((k) => k !== "top").map((k) => btn("cd " + k, k + "/")).join(""))],
-    cd: ["", (args) => {
-      const k = (args[0] || "top").replace(/\/$/, "").toLowerCase();
-      if (k === "~" || k === "..") return go("#top");
-      if (!SECTIONS[k]) return print(`cd: no such section: ${esc(k)}. Try ${btn("ls")}`);
-      go(SECTIONS[k]);
-    }],
-    pwd: ["", () => print("/home/visitor/vivan-shah")],
-    ticker: ["", () => {
-      const t = window.__vsTicker;
-      if (!t) return print("<span class='dim'>Market closed. Scroll to the top to see the live chart.</span>");
-      const up = t.chg >= 0;
-      print(`<b>VSHAH</b> ${t.v.toFixed(2)} <span class="${up ? "up" : "sig"}">${up ? "▲" : "▼"} ${Math.abs(t.chg).toFixed(2)}%</span> <span class="dim">· simulated · long-term outlook: bullish</span>`);
-    }],
-    time: ["", () => print(`Houston, TX · ${esc(houston())}`)],
-    date: ["", () => COMMANDS.time[1]()],
-    echo: ["", (args) => print(esc(args.join(" ")))],
-    clear: ["", () => { out.innerHTML = ""; }],
-    exit: ["", () => dlg.close()],
-    hire: ["", () => print(`Permission denied. Try ${btn("sudo hire vivan")}`)],
-    sudo: ["", (args) => {
-      const rest = args.join(" ").toLowerCase();
-      if (/^hire( vivan)?( shah)?$/.test(rest)) {
-        print(`<span class="up">✔ Access granted.</span> Great choice.`);
-        print("Drafting an email to Vivan…");
-        setTimeout(() => { if (L.email) location.href = `mailto:${L.email}?subject=${encodeURIComponent("Let's talk")}`; }, 700);
-      } else print(`<span class="sig">sudo:</span> nice try. You're a visitor here.`);
-    }],
-    rm: ["", () => print(`<span class="sig">rm:</span> this portfolio is read-only. Nothing was harmed.`)],
-  };
-  COMMANDS.projects = COMMANDS.work;
-  COMMANDS.certifications = COMMANDS.certs;
-  COMMANDS.honors = COMMANDS.awards;
-  COMMANDS.cls = COMMANDS.clear;
-  COMMANDS.quit = COMMANDS.exit;
-
-  const history = [];
-  let hIdx = 0;
-  const run = (raw) => {
-    const line = raw.trim();
-    print(`<span class="sig">›</span>${esc(line)}`, "term-echo gap");
-    if (!line) return;
-    history.push(line); hIdx = history.length;
-    const [name, ...args] = line.split(/\s+/);
-    const cmd = COMMANDS[name.toLowerCase()];
-    if (cmd) cmd[1](args);
-    else print(`command not found: ${esc(name)}. Type ${btn("help")}`);
-  };
-
-  let booted = false;
-  const boot = () => {
-    booted = true;
-    print(`<span class="dim">Last login: ${esc(new Date().toString().slice(0, 24))} on ttys001</span>`);
-    print(`<b>VS-OS 1.0</b> · ${esc(D.name)}'s portfolio terminal`, "gap");
-    print(`Type <b>help</b> to see what you can do, or start here:`, "gap");
-    print(["about", "work", "experience", "contact", "help"].map((c) => btn(c)).join(""));
-  };
-  const open = () => {
-    if (dlg.open) return;
-    dlg.showModal();
-    if (!booted) boot();
-    input.focus();
-  };
-
-  document.querySelectorAll(".term-btn").forEach((b) => b.addEventListener("click", open));
-  dlg.querySelector(".term-close").addEventListener("click", () => dlg.close());
-  dlg.addEventListener("click", (ev) => {
-    if (ev.target === dlg) return dlg.close();            // click on the backdrop
-    const c = ev.target.closest(".term-cmd");
-    if (c) { run(c.dataset.cmd); input.focus(); }
-  });
-  form.addEventListener("submit", (ev) => { ev.preventDefault(); run(input.value); input.value = ""; });
-  input.addEventListener("keydown", (ev) => {
-    if (ev.key === "ArrowUp" && history.length) { hIdx = Math.max(0, hIdx - 1); input.value = history[hIdx]; ev.preventDefault(); }
-    else if (ev.key === "ArrowDown" && history.length) { hIdx = Math.min(history.length, hIdx + 1); input.value = history[hIdx] || ""; ev.preventDefault(); }
-    else if (ev.key === "Tab") {
-      ev.preventDefault();
-      const v = input.value.trim().toLowerCase();
-      if (!v) return;
-      const hits = Object.keys(COMMANDS).filter((k) => k.startsWith(v));
-      if (hits.length === 1) input.value = hits[0] + " ";
-      else if (hits.length > 1) print(`<span class="dim">${hits.join("  ")}</span>`);
-    }
-  });
-
-  // "/" or Ctrl/⌘+K opens the terminal from anywhere (unless you're typing in a field).
-  document.addEventListener("keydown", (ev) => {
-    const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName || "") || document.activeElement?.isContentEditable;
-    if ((ev.key === "/" && !typing && !ev.metaKey && !ev.ctrlKey) || ((ev.metaKey || ev.ctrlKey) && ev.key.toLowerCase() === "k")) {
-      ev.preventDefault();
-      open();
-    }
-  });
 })();

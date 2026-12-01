@@ -73,48 +73,10 @@ def header(c: dict) -> str:
     <nav aria-label="Sections">
       <a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
     </nav>
-    <button class="term-btn mono" type="button" aria-haspopup="dialog" aria-label="Open terminal (shortcut: /)"><kbd>/</kbd> Terminal</button>
     <span class="clock mono" aria-label="Local time in Houston">HOU <span id="clock">--:--</span></span>
   </div>
 </header>"""
 
-
-def site_data(c: dict) -> str:
-    """Compact JSON copy of the content, read by the in-page terminal."""
-    certs = [x if isinstance(x, dict) else {"name": x} for x in c.get("certifications", [])]
-    featured = [x for x in certs if x.get("featured")] or certs[:6]
-    data = {
-        "name": c["name"],
-        "location": c.get("location", ""),
-        "headline": [x.strip() for x in c["headline"].split("|") if x.strip()],
-        "about": c.get("about", []),
-        "currently": c.get("currently", []),
-        "experience": [
-            {"title": j["roles"][0]["title"], "org": j["org"], "dates": j["roles"][0]["dates"]}
-            for j in c.get("experience", []) if j.get("roles")
-        ],
-        "projects": [{"title": p["title"], "badge": p.get("badge", ""), "description": p.get("description", "")}
-                     for p in c.get("projects", [])],
-        "skills": c.get("skills", []),
-        "certs": {"count": len(certs), "featured": [f'{x["name"]} · {x.get("issuer", "")}' for x in featured]},
-        "honors": [h["name"] if isinstance(h, dict) else h for h in c.get("honors", [])],
-        "links": c.get("links", {}),
-    }
-    return json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
-
-
-def terminal() -> str:
-    return """
-<dialog class="term" aria-label="Portfolio terminal">
-  <div class="term-head mono"><span>visitor@vivan-shah: ~</span><button class="term-close" type="button" aria-label="Close terminal">esc ×</button></div>
-  <div class="term-body">
-    <div class="term-out" aria-live="polite"></div>
-    <form class="term-line" autocomplete="off">
-      <label class="term-prompt" for="term-input">visitor@vs ~ %</label>
-      <input id="term-input" class="term-input" type="text" spellcheck="false" autocapitalize="off" autocorrect="off" enterkeyhint="send">
-    </form>
-  </div>
-</dialog>"""
 
 
 def hero(c: dict) -> str:
@@ -452,8 +414,6 @@ def page(c: dict) -> str:
   <span>Built from scratch in Python · Hosted on GitHub Pages</span>
   <a href="#top">Back to top ↑</a>
 </footer>
-{terminal()}
-<script id="site-data" type="application/json">{site_data(c)}</script>
 <script src="static/script.js?v={v}"></script>
 </body>
 </html>
