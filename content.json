@@ -448,17 +448,148 @@
     {
       "title": "EcoFresh Mart",
       "badge": "hackMISSO 2025 · 2nd Place",
-      "description": "A project management hackathon challenge to enhance the customer experience for EcoFresh Mart, delivered as a responsive, user-centered digital experience with real-time features across every device.",
+      "description": "EcoEnhance, an e-commerce management system that transforms the customer experience for EcoFresh Mart, a fast-growing online marketplace for organic and eco-friendly products.",
+      "deck": {
+        "pdf": "assets/projects/ecofresh-mart/ecofresh-mart-deck.pdf",
+        "slides": [
+          {
+            "src": "assets/projects/ecofresh-mart/slide-01.jpg",
+            "title": "Title"
+          },
+          {
+            "src": "assets/projects/ecofresh-mart/slide-02.jpg",
+            "title": "Meet our team"
+          },
+          {
+            "src": "assets/projects/ecofresh-mart/slide-03.jpg",
+            "title": "Table of contents"
+          },
+          {
+            "src": "assets/projects/ecofresh-mart/slide-04.jpg",
+            "title": "Conflict analysis"
+          },
+          {
+            "src": "assets/projects/ecofresh-mart/slide-05.jpg",
+            "title": "Solution"
+          },
+          {
+            "src": "assets/projects/ecofresh-mart/slide-06.jpg",
+            "title": "SWOT analysis of Shopify Plus"
+          },
+          {
+            "src": "assets/projects/ecofresh-mart/slide-07.jpg",
+            "title": "Project plan"
+          },
+          {
+            "src": "assets/projects/ecofresh-mart/slide-08.jpg",
+            "title": "Initiation: charter"
+          },
+          {
+            "src": "assets/projects/ecofresh-mart/slide-09.jpg",
+            "title": "Initiation: stakeholder buy-in"
+          },
+          {
+            "src": "assets/projects/ecofresh-mart/slide-10.jpg",
+            "title": "Budget breakdown"
+          },
+          {
+            "src": "assets/projects/ecofresh-mart/slide-11.jpg",
+            "title": "Budget plan distribution"
+          },
+          {
+            "src": "assets/projects/ecofresh-mart/slide-12.jpg",
+            "title": "User story: personalized recommendations"
+          },
+          {
+            "src": "assets/projects/ecofresh-mart/slide-13.jpg",
+            "title": "User story: real-time inventory"
+          },
+          {
+            "src": "assets/projects/ecofresh-mart/slide-14.jpg",
+            "title": "User story: enhanced interface"
+          },
+          {
+            "src": "assets/projects/ecofresh-mart/slide-15.jpg",
+            "title": "User story: data analytics"
+          },
+          {
+            "src": "assets/projects/ecofresh-mart/slide-16.jpg",
+            "title": "User story: mobile app"
+          },
+          {
+            "src": "assets/projects/ecofresh-mart/slide-17.jpg",
+            "title": "Website design"
+          },
+          {
+            "src": "assets/projects/ecofresh-mart/slide-18.jpg",
+            "title": "Mobile app design"
+          },
+          {
+            "src": "assets/projects/ecofresh-mart/slide-19.jpg",
+            "title": "Development & testing"
+          },
+          {
+            "src": "assets/projects/ecofresh-mart/slide-20.jpg",
+            "title": "Deployment & training"
+          },
+          {
+            "src": "assets/projects/ecofresh-mart/slide-21.jpg",
+            "title": "Data analytics"
+          },
+          {
+            "src": "assets/projects/ecofresh-mart/slide-22.jpg",
+            "title": "Monitoring & support"
+          },
+          {
+            "src": "assets/projects/ecofresh-mart/slide-23.jpg",
+            "title": "Risk management"
+          },
+          {
+            "src": "assets/projects/ecofresh-mart/slide-24.jpg",
+            "title": "Conclusion"
+          },
+          {
+            "src": "assets/projects/ecofresh-mart/slide-25.jpg",
+            "title": "Thank you"
+          }
+        ]
+      },
+      "challenge": "As EcoFresh Mart scaled, customer satisfaction was falling. Shoppers struggled to navigate the website, inventory wasn't updated in real time so customers tried to buy out-of-stock items, slow order processing led to late deliveries and cancellations, and there were no personalized recommendations to help customers discover products.",
+      "features": [
+        {
+          "name": "Personalized recommendations",
+          "text": "Machine learning analyzes customer preferences and browsing behavior to suggest relevant products."
+        },
+        {
+          "name": "Live inventory tracking",
+          "text": "Shopify Plus integration tracks stock levels, flags low inventory, and automates updates to eliminate out-of-stock surprises."
+        },
+        {
+          "name": "Redesigned website and mobile app",
+          "text": "Easy-to-navigate categories, an intuitive search bar, and an optimized mobile shopping experience."
+        },
+        {
+          "name": "Data analytics dashboard",
+          "text": "Insights on customer behavior, sales trends, and inventory performance to drive data-driven decisions."
+        },
+        {
+          "name": "Agile rollout",
+          "text": "A four-week plan from initiation through development, testing, deployment, and training, backed by a $180K budget with a 10% risk reserve."
+        }
+      ],
       "bullets": [
-        "Analyzed EcoFresh Mart's business challenge and developed a scalable solution to improve customer satisfaction.",
-        "Designed a responsive interface with real-time features that streamlines the customer journey on any device.",
-        "Coordinated tasks and deliverables across the team to deliver on time under competition deadlines."
+        "Placed 2nd at the hackMISSO Case Competition.",
+        "Served as Data Analyst on a five-person team, contributing the analytics plan for tracking customer behavior and sales trends and projecting post-launch website growth.",
+        "Helped plan a $180,000 budget across five project phases and write user stories with acceptance criteria for each feature.",
+        "Designed the solution around a SWOT analysis of Shopify Plus and a risk plan covering data privacy, integration, adoption, and cost overruns."
       ],
       "tags": [
-        "Customer Experience",
+        "Project Management",
+        "Data Analytics",
         "UI/UX",
-        "Design Thinking",
-        "Project Management"
+        "Agile Methodologies",
+        "Web Design",
+        "Budgeting"
       ],
       "links": []
     }
@@ -492,7 +623,9 @@
         "Salesforce",
         "Google Workspace with Gemini",
         "UI/UX Design",
-        "AI Tools"
+        "AI Tools",
+        "Agile Methodologies",
+        "Web Design"
       ]
     },
     {
