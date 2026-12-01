@@ -211,14 +211,105 @@
     },
     {
       "title": "Supply Chain as a Product",
-      "badge": "Deloitte Case Competition · Oct 2025",
-      "description": "Deloitte's case company, Green Star Technologies, was facing order challenges across its supply chain. Our team built a data-driven strategy to transform it by managing the supply chain like a product.",
-      "bullets": [],
+      "badge": "Deloitte × MISSO × APM Case Competition · Oct 2025",
+      "description": "A strategy to transform GreenStar Technologies, a global chipset module manufacturer, by turning its supply chain into its strongest product.",
+      "deck": {
+        "pdf": "assets/projects/supply-chain-as-a-product/supply-chain-as-a-product-deck.pdf",
+        "slides": [
+          {
+            "src": "assets/projects/supply-chain-as-a-product/slide-1.jpg",
+            "title": "Title"
+          },
+          {
+            "src": "assets/projects/supply-chain-as-a-product/slide-2.jpg",
+            "title": "Agenda"
+          },
+          {
+            "src": "assets/projects/supply-chain-as-a-product/slide-3.jpg",
+            "title": "Company overview"
+          },
+          {
+            "src": "assets/projects/supply-chain-as-a-product/slide-4.jpg",
+            "title": "Challenges & objectives"
+          },
+          {
+            "src": "assets/projects/supply-chain-as-a-product/slide-5.jpg",
+            "title": "Delivery performance"
+          },
+          {
+            "src": "assets/projects/supply-chain-as-a-product/slide-6.jpg",
+            "title": "Inventory inefficiencies"
+          },
+          {
+            "src": "assets/projects/supply-chain-as-a-product/slide-7.jpg",
+            "title": "Demand volatility"
+          },
+          {
+            "src": "assets/projects/supply-chain-as-a-product/slide-8.jpg",
+            "title": "Shipment visibility"
+          },
+          {
+            "src": "assets/projects/supply-chain-as-a-product/slide-9.jpg",
+            "title": "Financials"
+          },
+          {
+            "src": "assets/projects/supply-chain-as-a-product/slide-10.jpg",
+            "title": "Proposed solutions"
+          },
+          {
+            "src": "assets/projects/supply-chain-as-a-product/slide-11.jpg",
+            "title": "Phased rollout strategy"
+          },
+          {
+            "src": "assets/projects/supply-chain-as-a-product/slide-12.jpg",
+            "title": "Rollout details & expected impact"
+          },
+          {
+            "src": "assets/projects/supply-chain-as-a-product/slide-13.jpg",
+            "title": "Success metrics (KPIs)"
+          },
+          {
+            "src": "assets/projects/supply-chain-as-a-product/slide-14.jpg",
+            "title": "Thank you"
+          }
+        ]
+      },
+      "challenge": "GreenStar Technologies serves Tier 1, 2, and 3 clients worldwide, but order inefficiency was causing delays, bottlenecks, and reduced operational effectiveness. Our analysis found inconsistent on-time delivery, excess inventory tying up working capital, high demand volatility, and limited shipment visibility, especially for Tier 2 and Tier 3 customers.",
+      "features": [
+        {
+          "name": "Supply chain visibility portal",
+          "text": "Real-time order and shipment tracking that builds transparency and strengthens SLA trust across every tier."
+        },
+        {
+          "name": "AI demand forecasting",
+          "text": "Improves planning efficiency and reduces stockouts, overstocking, and order volatility."
+        },
+        {
+          "name": "Hybrid inventory model",
+          "text": "Cuts Tier 2 lead time by roughly 20% and significantly improves delivery reliability."
+        },
+        {
+          "name": "Optimized logistics cost structure",
+          "text": "Reduces delivery cost per unit and frees up working capital."
+        },
+        {
+          "name": "Phased rollout",
+          "text": "Pilot with Tier 2 (0–6 months), expand to Tier 1 (6–12 months), then integrate globally (12–24 months)."
+        }
+      ],
+      "bullets": [
+        "Served as Project Implementation Lead on a five-person team.",
+        "Cleaned and analyzed three years of order data to pinpoint bottlenecks in delivery, inventory, and shipment tracking.",
+        "Defined KPIs projecting an 8–12 point lift in on-time delivery, a $10M reduction in excess inventory, and 95% global tracking coverage.",
+        "Built charts and dashboards that turned the data into clear, actionable insights."
+      ],
       "tags": [
-        "Supply Chain",
         "Data Analytics",
         "Data Cleaning",
-        "Strategy"
+        "Data Visualization",
+        "Business Analytics",
+        "Organizational Leadership",
+        "Presentation Skills"
       ],
       "links": []
     },
@@ -258,7 +349,9 @@
       "group": "Analytics & Data",
       "items": [
         "Business Analytics",
+        "Data Analysis",
         "Data Cleaning",
+        "Data Visualization",
         "Power BI",
         "Microsoft Excel"
       ]
@@ -289,7 +382,9 @@
         "Communication",
         "Public Speaking",
         "Project Management",
-        "Fundraising"
+        "Fundraising",
+        "Organizational Leadership",
+        "Time Management"
       ]
     }
   ],
