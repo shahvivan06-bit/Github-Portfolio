@@ -3,11 +3,12 @@
   "initials": "VS",
   "photo": "",
   "location": "Houston, Texas",
-  "tagline": [
-    "Business mind,",
-    "tech instincts."
-  ],
   "headline": "MIS & Entrepreneurship double major with a minor in Finance | Wolff Center for Entrepreneurship Class of 2028 | Passionate about technology, AI, and business innovation.",
+  "currently": [
+    "Adobe Student Ambassador",
+    "MIS & Entrepreneurship @ UH Bauer",
+    "Wolff Center for Entrepreneurship"
+  ],
   "roles": [
     "MIS & Entrepreneurship Student",
     "Capgemini I&D Launch Intern",
@@ -39,15 +40,42 @@
       "label": "Industry events"
     }
   ],
-  "marquee": [
-    "Capgemini",
-    "Adobe",
-    "Deloitte Digital",
-    "C.T. Bauer College of Business",
-    "Wolff Center for Entrepreneurship",
-    "MISSO",
-    "hackMISSO",
-    "EY Job Simulation"
+  "ticker": [
+    {
+      "sym": "HACKMISSO",
+      "val": "2ND PLACE",
+      "note": "2025 & 2026"
+    },
+    {
+      "sym": "DEANS.LIST",
+      "val": "x4",
+      "note": "every semester"
+    },
+    {
+      "sym": "MISSO",
+      "val": "700+",
+      "note": "members served"
+    },
+    {
+      "sym": "CAPGEMINI",
+      "val": "I&D",
+      "note": "launch intern '26"
+    },
+    {
+      "sym": "ADOBE",
+      "val": "AMBASSADOR",
+      "note": "since aug '26"
+    },
+    {
+      "sym": "EVENTS",
+      "val": "40+",
+      "note": "deloitte · aws · ey"
+    },
+    {
+      "sym": "BUDGET.SIM",
+      "val": "$180K",
+      "note": "in-time solutions"
+    }
   ],
   "about": [
     "I'm a student at the C.T. Bauer College of Business at the University of Houston, where I combine analytical thinking, technology, and creativity to solve problems and create real business impact.",
