@@ -370,8 +370,8 @@ def page(c: dict) -> str:
     desc = e(c["headline"])
     site = c.get("site_url", "").rstrip("/")
     og_image = (
-        f'<meta property="og:image" content="{e(site)}/assets/og-image.png">\n'
-        '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
+        f'<meta property="og:image" content="{e(site)}/assets/og-image.jpg">\n'
+        '<meta property="og:image:width" content="2400">\n<meta property="og:image:height" content="1260">\n'
         f'<meta property="og:url" content="{e(site)}/">\n<meta name="twitter:card" content="summary_large_image">\n'
     ) if site else ""
     favicon = (
