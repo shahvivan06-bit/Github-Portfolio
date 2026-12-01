@@ -88,6 +88,7 @@ def hero(c: dict) -> str:
     currently = "".join(f"<li>{e(x)}</li>" for x in c.get("currently", []))
     return f"""
 <section class="hero wrap" id="top">
+  <canvas class="hero-canvas" aria-hidden="true"></canvas>
   <div class="hero-meta mono">
     <span>Portfolio / {date.today().year}</span>
     <span>{e(c.get("location", ""))}</span>
