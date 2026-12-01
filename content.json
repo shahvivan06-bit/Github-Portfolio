@@ -133,8 +133,39 @@
       "title": "In-Time Solutions",
       "badge": "hackMISSO 2026 · 2nd Place",
       "description": "A personal and workplace financial wellness prototype that turns complex financial information into clear, actionable insights for employees.",
-      "image": "assets/projects/in-time-solutions.png",
-      "image_alt": "In-Time Solutions title slide",
+      "deck": {
+        "pdf": "assets/projects/in-time-solutions/in-time-solutions-deck.pdf",
+        "slides": [
+          {
+            "src": "assets/projects/in-time-solutions/slide-1.jpg",
+            "title": "Title"
+          },
+          {
+            "src": "assets/projects/in-time-solutions/slide-2.jpg",
+            "title": "The problem"
+          },
+          {
+            "src": "assets/projects/in-time-solutions/slide-3.jpg",
+            "title": "The solution"
+          },
+          {
+            "src": "assets/projects/in-time-solutions/slide-4.jpg",
+            "title": "Key features"
+          },
+          {
+            "src": "assets/projects/in-time-solutions/slide-5.jpg",
+            "title": "Implementation & budget"
+          },
+          {
+            "src": "assets/projects/in-time-solutions/slide-6.jpg",
+            "title": "Impact"
+          },
+          {
+            "src": "assets/projects/in-time-solutions/slide-7.jpg",
+            "title": "Thank you"
+          }
+        ]
+      },
       "challenge": "Employees often face financial stress that affects their productivity, focus, and overall well-being. Many struggle to manage personal and work-related finances, from budgeting and savings to debt and understanding workplace benefits. Our task was to design a solution that simplifies financial management and empowers employees to take action.",
       "features": [
         {

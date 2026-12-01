@@ -183,13 +183,49 @@ def experience(c: dict) -> str:
 </section>"""
 
 
+def deck(p: dict) -> str:
+    """Swipeable slide viewer for a project's pitch deck."""
+    d = p.get("deck") or {}
+    slides = d.get("slides", [])
+    if not slides:
+        return ""
+    n = len(slides)
+    figs = "".join(
+        f'<figure class="deck-slide" role="group" aria-roledescription="slide" aria-label="{k} of {n}: {e(s.get("title", ""))}">'
+        f'<img src="{e(s["src"])}" alt="{e(p["title"])} deck, slide {k}: {e(s.get("title", ""))}" width="1600" height="900"'
+        f'{"" if k == 1 else " loading=\"lazy\""} draggable="false"></figure>'
+        for k, s in enumerate(slides, start=1)
+    )
+    thumbs = "".join(
+        f'<button class="deck-thumb{" on" if k == 1 else ""}" type="button" data-i="{k - 1}" aria-label="Go to slide {k}: {e(s.get("title", ""))}">'
+        f'<img src="{e(s["src"])}" alt="" loading="lazy"></button>'
+        for k, s in enumerate(slides, start=1)
+    )
+    titles = e(json.dumps([s.get("title", "") for s in slides]))
+    return f"""
+        <div class="deck" role="region" aria-roledescription="carousel" aria-label="{e(p["title"])} pitch deck" data-titles="{titles}" tabindex="0">
+          <div class="deck-stage"><div class="deck-track">{figs}</div></div>
+          <div class="deck-bar mono">
+            <button class="deck-btn deck-prev" type="button" aria-label="Previous slide">&larr;</button>
+            <span class="deck-count" aria-live="polite"><b>01</b> / {n:02d} <span class="deck-title">{e(slides[0].get("title", ""))}</span></span>
+            <span class="deck-progress" aria-hidden="true"><i style="width:{100 / n:.2f}%"></i></span>
+            <button class="deck-btn deck-next" type="button" aria-label="Next slide">&rarr;</button>
+            <button class="deck-btn deck-full" type="button" aria-label="View full screen">&#x26F6;</button>
+          </div>
+          <div class="deck-thumbs">{thumbs}</div>
+        </div>"""
+
+
 def work(c: dict) -> str:
     items = []
     for i, p in enumerate(c.get("projects", []), start=1):
         tags = " / ".join(e(t) for t in p.get("tags", []))
+        link_items = list(p.get("links", []))
+        if (p.get("deck") or {}).get("pdf"):
+            link_items.append({"label": "Download the deck (PDF)", "url": p["deck"]["pdf"]})
         links = "".join(
             f'<a class="ln" href="{e(l["url"])}" target="_blank" rel="noopener"><span>{e(l["label"])}</span>{ARROW}</a>'
-            for l in p.get("links", [])
+            for l in link_items
         )
         img = (
             f'<figure class="case-fig"><img src="{e(p["image"])}" alt="{e(p.get("image_alt", p["title"]))}" loading="lazy"></figure>'
@@ -223,6 +259,7 @@ def work(c: dict) -> str:
         <p class="mono badge">{e(p.get("badge", ""))}</p>
         <h3>{e(p["title"])}</h3>
         <div class="case-intro{' has-img' if img else ''}"><p class="case-desc">{e(p["description"])}</p>{img}</div>
+        {deck(p)}
         {f'<div class="case-links">{links}</div>' if links else ''}
         {body}
         <p class="mono tags">{tags}</p>
