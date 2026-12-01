@@ -320,13 +320,128 @@
     {
       "title": "SugarLite",
       "badge": "Shell Case Competition · Spring 2025",
-      "description": "A sustainable supply chain solution designed to reduce environmental impact across global supply chains, developed with a team at the C.T. Bauer College of Business.",
-      "bullets": [],
+      "description": "A sustainable supply chain strategy for the fashion industry, built around SugarLite: a recyclable line of shoes made from sugarcane-based materials.",
+      "deck": {
+        "pdf": "assets/projects/sugarlite/sugarlite-deck.pdf",
+        "slides": [
+          {
+            "src": "assets/projects/sugarlite/slide-01.jpg",
+            "title": "Title"
+          },
+          {
+            "src": "assets/projects/sugarlite/slide-02.jpg",
+            "title": "Meet our consultants"
+          },
+          {
+            "src": "assets/projects/sugarlite/slide-03.jpg",
+            "title": "Table of contents"
+          },
+          {
+            "src": "assets/projects/sugarlite/slide-04.jpg",
+            "title": "The ethical issue"
+          },
+          {
+            "src": "assets/projects/sugarlite/slide-05.jpg",
+            "title": "Consumer demand for sustainability"
+          },
+          {
+            "src": "assets/projects/sugarlite/slide-06.jpg",
+            "title": "Financial implications"
+          },
+          {
+            "src": "assets/projects/sugarlite/slide-07.jpg",
+            "title": "Environmental regulations"
+          },
+          {
+            "src": "assets/projects/sugarlite/slide-08.jpg",
+            "title": "Legal limits & implications"
+          },
+          {
+            "src": "assets/projects/sugarlite/slide-09.jpg",
+            "title": "Case study: Patagonia"
+          },
+          {
+            "src": "assets/projects/sugarlite/slide-10.jpg",
+            "title": "Solutions"
+          },
+          {
+            "src": "assets/projects/sugarlite/slide-11.jpg",
+            "title": "Implications of the solutions"
+          },
+          {
+            "src": "assets/projects/sugarlite/slide-12.jpg",
+            "title": "Phytoremediation data"
+          },
+          {
+            "src": "assets/projects/sugarlite/slide-13.jpg",
+            "title": "SugarLite data"
+          },
+          {
+            "src": "assets/projects/sugarlite/slide-14.jpg",
+            "title": "Recommendation"
+          },
+          {
+            "src": "assets/projects/sugarlite/slide-15.jpg",
+            "title": "Societal implications"
+          },
+          {
+            "src": "assets/projects/sugarlite/slide-16.jpg",
+            "title": "Implementation"
+          },
+          {
+            "src": "assets/projects/sugarlite/slide-17.jpg",
+            "title": "Works cited (1)"
+          },
+          {
+            "src": "assets/projects/sugarlite/slide-18.jpg",
+            "title": "Works cited (2)"
+          },
+          {
+            "src": "assets/projects/sugarlite/slide-19.jpg",
+            "title": "Works cited (3)"
+          },
+          {
+            "src": "assets/projects/sugarlite/slide-20.jpg",
+            "title": "Thank you"
+          }
+        ]
+      },
+      "challenge": "The fashion industry produces about 10% of global emissions, more than aviation and shipping combined, along with 92 million tons of textile waste every year. Our task was to reduce supply chain disruptions while improving environmental sustainability and boosting business performance, without losing sight of tightening global regulations.",
+      "features": [
+        {
+          "name": "Sugarcane-based materials",
+          "text": "50% renewable sugarcane-derived resin with a 22% smaller carbon footprint and 30% less weight than traditional EVA."
+        },
+        {
+          "name": "Cost efficiency",
+          "text": "10–15% production cost savings versus PVC or leather alternatives."
+        },
+        {
+          "name": "Circular by design",
+          "text": "Fully recyclable, so worn-out pairs are repurposed into products like playground surfaces."
+        },
+        {
+          "name": "Cleaner, smarter logistics",
+          "text": "Real-time tracking, optimized routing, renewable energy, and cleaner transportation fuels to cut emissions and improve responsiveness."
+        },
+        {
+          "name": "Phased implementation",
+          "text": "Partner with sugarcane-based EVA suppliers, pilot in select products, train teams, then scale across product lines within 3–6 months."
+        }
+      ],
+      "bullets": [
+        "Served as Team Leader for an eight-person consulting team.",
+        "Identified key disruption points, including supplier bottlenecks, outdated infrastructure, and inefficient logistics.",
+        "Evaluated two solutions, phytoremediation and SugarLite, across financial, environmental, and legal dimensions before recommending SugarLite.",
+        "Showed how sustainability initiatives can cut costs, strengthen supply chains, and drive long-term revenue growth."
+      ],
       "tags": [
-        "Sustainability",
-        "Supply Chain",
         "Project Management",
-        "Budgeting"
+        "Team Leadership",
+        "Strategy",
+        "Statistical Data Analysis",
+        "Budgeting",
+        "Teamwork"
       ],
       "links": []
     },
@@ -354,6 +469,7 @@
       "items": [
         "Business Analytics",
         "Data Analysis",
+        "Statistical Data Analysis",
         "Data Cleaning",
         "Data Visualization",
         "Power BI",
