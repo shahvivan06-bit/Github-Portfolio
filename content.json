@@ -3,6 +3,10 @@
   "initials": "VS",
   "photo": "",
   "location": "Houston, Texas",
+  "tagline": [
+    "Business mind,",
+    "tech instincts."
+  ],
   "headline": "MIS & Entrepreneurship double major with a minor in Finance | Wolff Center for Entrepreneurship Class of 2028 | Passionate about technology, AI, and business innovation.",
   "roles": [
     "MIS & Entrepreneurship Student",
@@ -11,27 +15,45 @@
     "2x hackMISSO Finalist",
     "Wolff Center Class of 2028"
   ],
-
   "links": {
     "linkedin": "https://www.linkedin.com/in/vivan-shah-uh",
     "email": "shahvivan06@gmail.com",
     "github": "https://github.com/shahvivan06-bit",
     "resume": ""
   },
-
   "stats": [
-    { "value": "2x", "label": "hackMISSO 2nd Place" },
-    { "value": "700+", "label": "Member org I helped run" },
-    { "value": "4x", "label": "Dean's List" },
-    { "value": "40+", "label": "Industry events" }
+    {
+      "value": "2x",
+      "label": "hackMISSO 2nd Place"
+    },
+    {
+      "value": "700+",
+      "label": "Member org I helped run"
+    },
+    {
+      "value": "4x",
+      "label": "Dean's List"
+    },
+    {
+      "value": "40+",
+      "label": "Industry events"
+    }
   ],
-
+  "marquee": [
+    "Capgemini",
+    "Adobe",
+    "Deloitte Digital",
+    "C.T. Bauer College of Business",
+    "Wolff Center for Entrepreneurship",
+    "MISSO",
+    "hackMISSO",
+    "EY Job Simulation"
+  ],
   "about": [
     "I'm a student at the C.T. Bauer College of Business at the University of Houston, where I combine analytical thinking, technology, and creativity to solve problems and create real business impact.",
     "At MISSO, a 700+ member student organization, I served as Fundraising Officer and then Finance Officer, managing budgets, tracking expenditures, and supporting financial planning. Through 40+ professional events with firms like Deloitte, AWS, and EY, I've built a strong foundation in leadership, teamwork, and strategic decision-making.",
     "Most recently I completed a Launch Internship with Capgemini in Insights & Data, working on consulting projects focused on AI, user experience, and emerging technologies. Now, as an Adobe Student Ambassador, I help students use creative tools to bring their ideas to life."
   ],
-
   "education": [
     {
       "school": "University of Houston, C.T. Bauer College of Business",
@@ -40,11 +62,15 @@
       "dates": "2024 – Present"
     }
   ],
-
   "experience": [
     {
       "org": "Adobe",
-      "roles": [{ "title": "Adobe Student Ambassador", "dates": "Aug 2026 – Present" }],
+      "roles": [
+        {
+          "title": "Adobe Student Ambassador",
+          "dates": "Aug 2026 – Present"
+        }
+      ],
       "location": "Houston, TX",
       "bullets": [
         "Promote creativity and innovation on campus by helping students explore Adobe's tools to bring their ideas to life."
@@ -52,7 +78,12 @@
     },
     {
       "org": "Capgemini",
-      "roles": [{ "title": "Insights & Data Launch Intern", "dates": "May 2026 – Aug 2026" }],
+      "roles": [
+        {
+          "title": "Insights & Data Launch Intern",
+          "dates": "May 2026 – Aug 2026"
+        }
+      ],
       "location": "",
       "bullets": [
         "Worked on consulting projects focused on AI, user experience, research, and emerging technologies.",
@@ -62,10 +93,22 @@
     {
       "org": "MISSO: Management Information Systems Student Organization",
       "roles": [
-        { "title": "Finance Officer", "dates": "Dec 2025 – Jul 2026" },
-        { "title": "Fundraising Officer", "dates": "Apr 2025 – Dec 2025" },
-        { "title": "Operations, Media & Professional Development Committees", "dates": "Jan 2025 – Dec 2025" },
-        { "title": "Media Committee Member of the Semester", "dates": "Spring 2025" }
+        {
+          "title": "Finance Officer",
+          "dates": "Dec 2025 – Jul 2026"
+        },
+        {
+          "title": "Fundraising Officer",
+          "dates": "Apr 2025 – Dec 2025"
+        },
+        {
+          "title": "Operations, Media & Professional Development Committees",
+          "dates": "Jan 2025 – Dec 2025"
+        },
+        {
+          "title": "Media Committee Member of the Semester",
+          "dates": "Spring 2025"
+        }
       ],
       "location": "Houston, TX",
       "bullets": [
@@ -76,7 +119,12 @@
     },
     {
       "org": "Ted Bauer Leadership Certificate Program",
-      "roles": [{ "title": "Program Participant", "dates": "Aug 2025 – Apr 2026" }],
+      "roles": [
+        {
+          "title": "Program Participant",
+          "dates": "Aug 2025 – Apr 2026"
+        }
+      ],
       "location": "",
       "bullets": [
         "Completed weekly workshops on leadership frameworks, team dynamics, and ethical decision-making.",
@@ -85,21 +133,30 @@
     },
     {
       "org": "Deloitte Digital",
-      "roles": [{ "title": "Salesforce Career Journey", "dates": "Feb 2025 – Apr 2025" }],
+      "roles": [
+        {
+          "title": "Salesforce Career Journey",
+          "dates": "Feb 2025 – Apr 2025"
+        }
+      ],
       "location": "Virtual",
       "bullets": [
         "Six-week immersive program in Salesforce consulting and development; earned Trailhead credentials through hands-on work."
       ]
     }
   ],
-
   "projects": [
     {
       "title": "In-Time Solutions",
       "badge": "2nd Place · hackMISSO 2026",
       "icon": "trophy",
       "description": "A financial wellness prototype that helps employees manage personal and workplace finances, covering savings, debt, and benefits, with actionable guidance. Our team managed a $180,000 simulated budget to deliver a polished prototype under tight deadlines.",
-      "tags": ["FinTech", "UI/UX", "Budgeting", "Product Strategy"],
+      "tags": [
+        "FinTech",
+        "UI/UX",
+        "Budgeting",
+        "Product Strategy"
+      ],
       "links": []
     },
     {
@@ -107,7 +164,11 @@
       "badge": "2nd Place · hackMISSO 2025",
       "icon": "trophy",
       "description": "Designed a responsive, user-centered interface with real-time features to improve the customer journey across devices, built around a scalable solution to a real-world business challenge.",
-      "tags": ["UI/UX", "Design Thinking", "Project Management"],
+      "tags": [
+        "UI/UX",
+        "Design Thinking",
+        "Project Management"
+      ],
       "links": []
     },
     {
@@ -115,7 +176,12 @@
       "badge": "Capgemini Insights & Data",
       "icon": "spark",
       "description": "Consulting work during my Launch Internship exploring how AI and emerging technologies can improve user experience and drive business outcomes.",
-      "tags": ["AI", "Consulting", "Research", "UX"],
+      "tags": [
+        "AI",
+        "Consulting",
+        "Research",
+        "UX"
+      ],
       "links": []
     },
     {
@@ -123,7 +189,11 @@
       "badge": "Finance Officer",
       "icon": "chart",
       "description": "Ran budgeting and expense tracking for one of Bauer's largest student organizations, supporting events and programs for 700+ members.",
-      "tags": ["Budgeting", "Financial Planning", "Excel"],
+      "tags": [
+        "Budgeting",
+        "Financial Planning",
+        "Excel"
+      ],
       "links": []
     },
     {
@@ -131,18 +201,57 @@
       "badge": "Built with Python",
       "icon": "code",
       "description": "A static site generator I wrote in Python. All the content lives in one JSON file, and a script turns it into this website, which deploys automatically to GitHub Pages.",
-      "tags": ["Python", "HTML/CSS", "GitHub Actions"],
-      "links": [{ "label": "View code", "url": "https://github.com/shahvivan06-bit/Github-Portfolio" }]
+      "tags": [
+        "Python",
+        "HTML/CSS",
+        "GitHub Actions"
+      ],
+      "links": [
+        {
+          "label": "View code",
+          "url": "https://github.com/shahvivan06-bit/Github-Portfolio"
+        }
+      ]
     }
   ],
-
   "skills": [
-    { "group": "Analytics & Data", "items": ["Business Analytics", "Data Cleaning", "Power BI", "Microsoft Excel"] },
-    { "group": "Business & Finance", "items": ["Budgeting", "Financial Planning", "Resource Allocation", "Strategic Problem-Solving"] },
-    { "group": "Tech & Tools", "items": ["Salesforce (Trailhead)", "Gemini for Google Workspace", "UI/UX Design", "AI Tools"] },
-    { "group": "Leadership", "items": ["Team Collaboration", "Public Speaking", "Project Management", "Fundraising"] }
+    {
+      "group": "Analytics & Data",
+      "items": [
+        "Business Analytics",
+        "Data Cleaning",
+        "Power BI",
+        "Microsoft Excel"
+      ]
+    },
+    {
+      "group": "Business & Finance",
+      "items": [
+        "Budgeting",
+        "Financial Planning",
+        "Resource Allocation",
+        "Strategic Problem-Solving"
+      ]
+    },
+    {
+      "group": "Tech & Tools",
+      "items": [
+        "Salesforce (Trailhead)",
+        "Gemini for Google Workspace",
+        "UI/UX Design",
+        "AI Tools"
+      ]
+    },
+    {
+      "group": "Leadership",
+      "items": [
+        "Team Collaboration",
+        "Public Speaking",
+        "Project Management",
+        "Fundraising"
+      ]
+    }
   ],
-
   "certifications": [
     "Power BI: Dashboards for Beginners",
     "Excel Essential Training (Microsoft 365)",
@@ -150,7 +259,6 @@
     "EY: Audit Job Simulation",
     "CEO Excellence: The Six Mindsets of Exceptional Leaders"
   ],
-
   "honors": [
     "Dean's List: Fall 2024, Spring 2025, Fall 2025, Spring 2026",
     "Academic Scholarship: Fall 2024 – Spring 2026",
