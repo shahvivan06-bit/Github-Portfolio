@@ -147,9 +147,12 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .case-desc { max-width: 62ch; font-size: 1.08rem; }
 .case-bul { max-width: 66ch; margin-bottom: 18px; }
 .tags { color: var(--dim); margin: 0; }
-.case-links { margin-top: 14px; }
-.case-img { grid-column: 2; width: 100%; max-width: 640px; border: 1px solid var(--line); filter: grayscale(.6); transition: filter .4s; }
-.case:hover .case-img { filter: none; }
+.case-links { margin: 0 0 18px; }
+.case-intro.has-img { display: grid; grid-template-columns: 1fr minmax(240px, 360px); gap: 20px 40px; align-items: start; margin-bottom: 18px; }
+.case-intro.has-img .case-desc { margin: 0; }
+.case-fig { margin: 0; border: 1px solid var(--line-2); overflow: hidden; }
+.case-fig img { display: block; width: 100%; height: auto; filter: saturate(.55) brightness(.9); transform: scale(1.001); transition: filter .5s, transform .6s cubic-bezier(.2,.8,.2,1); }
+.case:hover .case-fig img { filter: none; transform: scale(1.03); }
 
 /* Skills */
 .sk-table { border-top: 1px solid var(--line-2); }
@@ -203,7 +206,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .r-tog { grid-column: 2; grid-row: 1 / 4; }
   .r-body { margin-left: 0; }
   .case { grid-template-columns: 1fr; gap: 8px; }
-  .case-img { grid-column: 1; }
+  .case-intro.has-img { grid-template-columns: 1fr; }
   .sk { grid-template-columns: 1fr; gap: 6px; }
   .hero-grid { grid-template-columns: 1fr; }
 }

@@ -133,6 +133,8 @@
       "title": "In-Time Solutions",
       "badge": "hackMISSO 2026 · 2nd Place",
       "description": "A personal and workplace financial wellness prototype that turns complex financial information into clear, actionable insights for employees.",
+      "image": "assets/projects/in-time-solutions.png",
+      "image_alt": "In-Time Solutions title slide",
       "challenge": "Employees often face financial stress that affects their productivity, focus, and overall well-being. Many struggle to manage personal and work-related finances, from budgeting and savings to debt and understanding workplace benefits. Our task was to design a solution that simplifies financial management and empowers employees to take action.",
       "features": [
         {
@@ -159,7 +161,7 @@
       "bullets": [
         "Placed 2nd at the hackMISSO Case Competition.",
         "Managed a $180,000 budget and allocated resources to deliver a polished prototype.",
-        "Worked with a diverse team to analyze, design, and present the solution under tight time constraints."
+        "Worked with a five-person team to analyze, design, and present the solution under tight time constraints."
       ],
       "tags": [
         "Teamwork",
@@ -169,7 +171,12 @@
         "Communication",
         "Presentation Skills"
       ],
-      "links": []
+      "links": [
+        {
+          "label": "View the interactive prototype",
+          "url": "https://pollen-cupid-14799518.figma.site/"
+        }
+      ]
     },
     {
       "title": "Supply Chain as a Product",

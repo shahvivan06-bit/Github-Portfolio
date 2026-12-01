@@ -191,7 +191,10 @@ def work(c: dict) -> str:
             f'<a class="ln" href="{e(l["url"])}" target="_blank" rel="noopener"><span>{e(l["label"])}</span>{ARROW}</a>'
             for l in p.get("links", [])
         )
-        img = f'<img class="case-img" src="{e(p["image"])}" alt="" loading="lazy">' if p.get("image") else ""
+        img = (
+            f'<figure class="case-fig"><img src="{e(p["image"])}" alt="{e(p.get("image_alt", p["title"]))}" loading="lazy"></figure>'
+            if p.get("image") else ""
+        )
         bullets = "".join(f"<li>{e(b)}</li>" for b in p.get("bullets", []))
         bullets = f'<ul class="bul case-bul">{bullets}</ul>' if bullets else ""
 
@@ -219,12 +222,11 @@ def work(c: dict) -> str:
       <div class="case-main">
         <p class="mono badge">{e(p.get("badge", ""))}</p>
         <h3>{e(p["title"])}</h3>
-        <p class="case-desc">{e(p["description"])}</p>
+        <div class="case-intro{' has-img' if img else ''}"><p class="case-desc">{e(p["description"])}</p>{img}</div>
+        {f'<div class="case-links">{links}</div>' if links else ''}
         {body}
         <p class="mono tags">{tags}</p>
-        {f'<div class="case-links">{links}</div>' if links else ''}
       </div>
-      {img}
     </article>""")
     return f"""
 <section class="sec wrap" id="work">
