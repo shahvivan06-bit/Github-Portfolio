@@ -136,23 +136,49 @@
       "bullets": [
         "Designed an intuitive, employee-focused interface for tracking savings, paying down debt, and understanding benefits.",
         "Managed a $180,000 budget and allocated resources to deliver a polished prototype.",
-        "Analyzed the problem, designed the solution, and pitched it to judges under tight time constraints."
+        "Analyzed the problem, designed the solution, and presented it to judges under tight time constraints."
       ],
       "tags": [
         "FinTech",
         "Financial Wellness",
         "UI/UX",
+        "Teamwork"
+      ],
+      "links": []
+    },
+    {
+      "title": "Supply Chain as a Product",
+      "badge": "Deloitte Case Competition · Oct 2025",
+      "description": "Deloitte's case company, Green Star Technologies, was facing order challenges across its supply chain. Our team built a data-driven strategy to transform it by managing the supply chain like a product.",
+      "bullets": [],
+      "tags": [
+        "Supply Chain",
+        "Data Analytics",
+        "Data Cleaning",
+        "Strategy"
+      ],
+      "links": []
+    },
+    {
+      "title": "SugarLite",
+      "badge": "Shell Case Competition · Spring 2025",
+      "description": "A sustainable supply chain solution designed to reduce environmental impact across global supply chains, developed with a team at the C.T. Bauer College of Business.",
+      "bullets": [],
+      "tags": [
+        "Sustainability",
+        "Supply Chain",
+        "Project Management",
         "Budgeting"
       ],
       "links": []
     },
     {
-      "title": "Customer Experience Platform",
+      "title": "EcoFresh Mart",
       "badge": "hackMISSO 2025 · 2nd Place",
-      "description": "A responsive, customer-facing solution to a real-world business challenge, built to raise customer satisfaction through seamless navigation and real-time features across every device.",
+      "description": "A project management hackathon challenge to enhance the customer experience for EcoFresh Mart, delivered as a responsive, user-centered digital experience with real-time features across every device.",
       "bullets": [
-        "Analyzed a real-world business challenge and developed a scalable solution to improve customer satisfaction.",
-        "Designed a responsive, user-centered interface with real-time features that improve the customer journey on any device.",
+        "Analyzed EcoFresh Mart's business challenge and developed a scalable solution to improve customer satisfaction.",
+        "Designed a responsive interface with real-time features that streamlines the customer journey on any device.",
         "Coordinated tasks and deliverables across the team to deliver on time under competition deadlines."
       ],
       "tags": [
