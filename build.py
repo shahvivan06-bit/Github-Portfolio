@@ -274,11 +274,54 @@ def work(c: dict) -> str:
 </section>"""
 
 
+def certifications(c: dict) -> str:
+    certs = [x if isinstance(x, dict) else {"name": x} for x in c.get("certifications", [])]
+    if not certs:
+        return ""
+
+    def meta(x, with_issuer=True):
+        parts = [x.get("issuer", "")] if with_issuer else []
+        parts.append(x.get("date", ""))
+        return " · ".join(p for p in parts if p)
+
+    featured = [x for x in certs if x.get("featured")] or certs[:6]
+    feat = "".join(
+        f'<li><span class="cert-name">{e(x["name"])}</span><span class="mono dim">{e(meta(x))}</span></li>'
+        for x in featured
+    )
+    # Full list grouped by issuer, in the order issuers first appear.
+    groups: dict[str, list] = {}
+    for x in certs:
+        groups.setdefault(x.get("issuer") or "Other", []).append(x)
+    all_html = "".join(
+        f'<div class="cert-group"><p class="mono k">{e(issuer)} <span>({len(items)})</span></p><ul>'
+        + "".join(
+            f'<li><span>{e(x["name"])}</span><span class="mono dim">{e(meta(x, with_issuer=False))}</span></li>'
+            for x in items
+        )
+        + "</ul></div>"
+        for issuer, items in groups.items()
+    )
+    n = len(certs)
+    toggle = (
+        f'<details class="cs certs-all"><summary class="mono"><span class="t-open">Show all {n} certifications</span>'
+        f'<span class="t-close">Show fewer</span></summary><div class="cert-groups">{all_html}</div></details>'
+        if n > len(featured) else ""
+    )
+    return f"""
+    <div class="certs">
+      <p class="mono k">Certifications <span class="count">{n}</span></p>
+      <ul class="cert-feat">{feat}</ul>
+      {toggle}
+    </div>"""
+
+
 def skills(c: dict) -> str:
     rows = "".join(
         f'<div class="sk"><p class="mono k">{e(g["group"])}</p><p class="sk-items">{" <i>/</i> ".join(e(x) for x in g["items"])}</p></div>'
         for g in c.get("skills", [])
     )
+
     def entry(x, sub_key):
         # Accept plain strings or {"name": ..., "<sub_key>": ...} objects.
         if isinstance(x, str):
@@ -286,17 +329,14 @@ def skills(c: dict) -> str:
         sub = f'<span class="mono dim">{e(x[sub_key])}</span>' if x.get(sub_key) else ""
         return f'<li><span class="entry"><span>{e(x["name"])}</span>{sub}</span></li>'
 
-    certs = "".join(entry(x, "issuer") for x in c.get("certifications", []))
     honors = "".join(entry(x, "detail") for x in c.get("honors", []))
     return f"""
 <section class="sec wrap" id="skills">
   <div class="sec-side">{label("04", "Skills & recognition")}</div>
   <div class="sec-main">
     <div class="sk-table">{rows}</div>
-    <div class="two lists">
-      <div><p class="mono k">Certifications</p><ol class="num">{certs}</ol></div>
-      <div><p class="mono k">Honors &amp; awards</p><ol class="num">{honors}</ol></div>
-    </div>
+    {certifications(c)}
+    <div class="honors"><p class="mono k">Honors &amp; awards</p><ol class="num cols">{honors}</ol></div>
   </div>
 </section>"""
 

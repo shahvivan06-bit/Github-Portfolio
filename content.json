@@ -597,7 +597,9 @@
         "Financial Planning",
         "Resource Allocation",
         "Strategic Problem-Solving",
-        "Strategic Planning"
+        "Strategic Planning",
+        "Risk Management",
+        "Financial Statements"
       ]
     },
     {
@@ -608,7 +610,11 @@
         "UI/UX Design",
         "AI Tools",
         "Agile Methodologies",
-        "Web Design"
+        "Web Design",
+        "Python",
+        "SQL",
+        "Microsoft Azure AI",
+        "Generative AI"
       ]
     },
     {
@@ -627,27 +633,164 @@
   "certifications": [
     {
       "name": "Ted Bauer Leadership Certificate",
-      "issuer": "C.T. Bauer College of Business"
+      "issuer": "C.T. Bauer College of Business",
+      "date": "Apr 2026",
+      "featured": true
     },
     {
-      "name": "Power BI: Dashboards for Beginners",
-      "issuer": "LinkedIn Learning"
+      "name": "Microsoft Azure AI Essentials Professional Certificate",
+      "issuer": "Microsoft",
+      "date": "Jul 2025",
+      "featured": true
     },
     {
-      "name": "Excel Essential Training (Microsoft 365)",
-      "issuer": "LinkedIn Learning"
-    },
-    {
-      "name": "Gemini for Google Workspace",
-      "issuer": "Google"
+      "name": "Goldman Sachs Risk Job Simulation",
+      "issuer": "Forage",
+      "date": "May 2025",
+      "featured": true
     },
     {
       "name": "EY Audit Job Simulation",
-      "issuer": "Forage"
+      "issuer": "EY",
+      "date": "Jul 2025",
+      "featured": true
+    },
+    {
+      "name": "SQL for Data Analysis",
+      "issuer": "LinkedIn Learning",
+      "date": "Jul 2025",
+      "featured": true
+    },
+    {
+      "name": "Learning Power BI Desktop",
+      "issuer": "LinkedIn Learning",
+      "date": "Jun 2025",
+      "featured": true
+    },
+    {
+      "name": "EY & Microsoft AI Skills Passport",
+      "issuer": "EY",
+      "date": "May 2025"
+    },
+    {
+      "name": "EY & Microsoft Green Skills Passport",
+      "issuer": "EY",
+      "date": "May 2025"
+    },
+    {
+      "name": "Python for Students",
+      "issuer": "LinkedIn Learning",
+      "date": "Jul 2025"
+    },
+    {
+      "name": "What Is Generative AI?",
+      "issuer": "LinkedIn Learning",
+      "date": "Jul 2025"
+    },
+    {
+      "name": "Statistics Foundations 1: The Basics",
+      "issuer": "LinkedIn Learning",
+      "date": "Jun 2025"
+    },
+    {
+      "name": "Data Analytics: Dashboards vs. Data Stories",
+      "issuer": "LinkedIn Learning",
+      "date": "Jun 2025"
+    },
+    {
+      "name": "Measuring Business Performance",
+      "issuer": "LinkedIn Learning",
+      "date": "Jun 2025"
+    },
+    {
+      "name": "Python in Excel",
+      "issuer": "LinkedIn Learning",
+      "date": "Jun 2025"
+    },
+    {
+      "name": "Power BI: Dashboards for Beginners",
+      "issuer": "LinkedIn Learning",
+      "date": "Jun 2025"
+    },
+    {
+      "name": "Excel Essential Training (Microsoft 365)",
+      "issuer": "LinkedIn Learning",
+      "date": "Jun 2025"
     },
     {
       "name": "CEO Excellence: The Six Mindsets of Exceptional Leaders",
-      "issuer": "LinkedIn Learning"
+      "issuer": "LinkedIn Learning",
+      "date": "Jun 2025"
+    },
+    {
+      "name": "Tips for Building Soft Skills with Elayne Fluker",
+      "issuer": "LinkedIn Learning",
+      "date": "Jun 2025"
+    },
+    {
+      "name": "Financial Statements Using Microsoft Excel",
+      "issuer": "Coursera Project Network",
+      "date": "May 2025"
+    },
+    {
+      "name": "Investment Risk Management",
+      "issuer": "Coursera Project Network",
+      "date": "May 2025"
+    },
+    {
+      "name": "How to Visualize Your Data Using Microsoft PowerPoint",
+      "issuer": "Coursera Project Network",
+      "date": "May 2025"
+    },
+    {
+      "name": "Public Speaking with Canva",
+      "issuer": "Coursera Project Network",
+      "date": "May 2025"
+    },
+    {
+      "name": "Finding, Sorting & Filtering Data in Microsoft Excel",
+      "issuer": "Coursera Project Network",
+      "date": "May 2025"
+    },
+    {
+      "name": "Getting Started with Microsoft Excel",
+      "issuer": "Coursera Project Network",
+      "date": "May 2025"
+    },
+    {
+      "name": "Agile Project Management",
+      "issuer": "HP LIFE",
+      "date": "May 2025"
+    },
+    {
+      "name": "Data Analytics & Science",
+      "issuer": "HP LIFE",
+      "date": "May 2025"
+    },
+    {
+      "name": "Finance Basics",
+      "issuer": "HP LIFE",
+      "date": "May 2025"
+    },
+    {
+      "name": "IT for Business Success",
+      "issuer": "HP LIFE",
+      "date": "May 2025"
+    },
+    {
+      "name": "Customer Experience (CX) for Business Success",
+      "issuer": "HP LIFE",
+      "date": "May 2025"
+    },
+    {
+      "name": "AI for Beginners",
+      "issuer": "HP LIFE",
+      "date": "May 2025"
+    },
+    {
+      "name": "Gemini for Google Workspace",
+      "issuer": "Simplilearn",
+      "date": "May 2025"
     }
   ],
   "honors": [

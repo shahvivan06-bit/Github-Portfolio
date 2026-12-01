@@ -271,3 +271,20 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .case-toggles { display: flex; flex-direction: column; gap: 6px; margin: 4px 0 20px; }
 .case-toggles > .cs { margin: 0; width: 100%; }
 .deck-pdf { margin-top: 6px; }
+
+/* Certifications: featured grid + expandable full list */
+.certs { margin-top: 56px; }
+.certs > .k .count { color: var(--sig); margin-left: 6px; }
+.cert-feat { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 28px; }
+.cert-feat li { display: flex; flex-direction: column; gap: 4px; padding: 14px 0 16px; border-top: 1px solid var(--line-2); }
+.cert-name { font: 500 1.02rem/1.35 var(--display); letter-spacing: -0.01em; }
+.cert-feat .mono, .cert-group li .mono { font-size: .68rem; }
+.certs-all { margin-top: 10px; }
+.cert-groups { columns: 3 220px; column-gap: 28px; padding-top: 24px; animation: open .35s ease; }
+.cert-group { break-inside: avoid; margin-bottom: 26px; }
+.cert-group .k span { color: var(--sig); }
+.cert-group li { display: flex; flex-direction: column; gap: 2px; padding: 8px 0; border-top: 1px solid var(--line); font-size: .94rem; }
+.honors { margin-top: 56px; }
+.num.cols { columns: 2 280px; column-gap: 28px; }
+.num.cols li { break-inside: avoid; }
+@media (max-width: 760px) { .cert-feat { grid-template-columns: 1fr; } }
