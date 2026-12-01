@@ -193,16 +193,17 @@ def deck(p: dict) -> str:
     figs = "".join(
         f'<figure class="deck-slide" role="group" aria-roledescription="slide" aria-label="{k} of {n}: {e(s.get("title", ""))}">'
         f'<img src="{e(s["src"])}" alt="{e(p["title"])} deck, slide {k}: {e(s.get("title", ""))}" width="1600" height="900"'
-        f'{"" if k == 1 else " loading=\"lazy\""} draggable="false"></figure>'
-        for k, s in enumerate(slides, start=1)
-    )
-    thumbs = "".join(
-        f'<button class="deck-thumb{" on" if k == 1 else ""}" type="button" data-i="{k - 1}" aria-label="Go to slide {k}: {e(s.get("title", ""))}">'
-        f'<img src="{e(s["src"])}" alt="" loading="lazy"></button>'
+        f' loading="lazy" draggable="false"></figure>'
         for k, s in enumerate(slides, start=1)
     )
     titles = e(json.dumps([s.get("title", "") for s in slides]))
+    pdf = (
+        f'<a class="ln deck-pdf" href="{e(d["pdf"])}" target="_blank" rel="noopener"><span>Download PDF</span>{ARROW}</a>'
+        if d.get("pdf") else ""
+    )
+    # Collapsed by default: slides only load once the visitor opens the deck.
     return f"""
+        <details class="cs deck-wrap"><summary class="mono"><span class="t-open">View the slides ({n})</span><span class="t-close">Hide the slides</span></summary>
         <div class="deck" role="region" aria-roledescription="carousel" aria-label="{e(p["title"])} pitch deck" data-titles="{titles}" tabindex="0">
           <div class="deck-stage"><div class="deck-track">{figs}</div></div>
           <div class="deck-bar mono">
@@ -212,8 +213,9 @@ def deck(p: dict) -> str:
             <button class="deck-btn deck-next" type="button" aria-label="Next slide">&rarr;</button>
             <button class="deck-btn deck-full" type="button" aria-label="View full screen">&#x26F6;</button>
           </div>
-          <div class="deck-thumbs">{thumbs}</div>
-        </div>"""
+          {pdf}
+        </div>
+        </details>"""
 
 
 def work(c: dict) -> str:
@@ -221,8 +223,6 @@ def work(c: dict) -> str:
     for i, p in enumerate(c.get("projects", []), start=1):
         tags = " / ".join(e(t) for t in p.get("tags", []))
         link_items = list(p.get("links", []))
-        if (p.get("deck") or {}).get("pdf"):
-            link_items.append({"label": "Download the deck (PDF)", "url": p["deck"]["pdf"]})
         links = "".join(
             f'<a class="ln" href="{e(l["url"])}" target="_blank" rel="noopener"><span>{e(l["label"])}</span>{ARROW}</a>'
             for l in link_items
@@ -259,9 +259,8 @@ def work(c: dict) -> str:
         <p class="mono badge">{e(p.get("badge", ""))}</p>
         <h3>{e(p["title"])}</h3>
         <div class="case-intro{' has-img' if img else ''}"><p class="case-desc">{e(p["description"])}</p>{img}</div>
-        {deck(p)}
         {f'<div class="case-links">{links}</div>' if links else ''}
-        {body}
+        <div class="case-toggles">{deck(p)}{body}</div>
         <p class="mono tags">{tags}</p>
       </div>
     </article>""")

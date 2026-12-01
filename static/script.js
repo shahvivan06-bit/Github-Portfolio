@@ -81,6 +81,7 @@
     });
     const realign = () => track.scrollTo({ left: cur * track.clientWidth, behavior: "auto" });
     window.addEventListener("resize", realign);
+    deck.closest("details")?.addEventListener("toggle", realign);
     ["fullscreenchange", "webkitfullscreenchange"].forEach((evt) => document.addEventListener(evt, () => { realign(); deck.focus({ preventScroll: true }); }));
 
     update(0);
