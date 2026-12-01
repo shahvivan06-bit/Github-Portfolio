@@ -113,6 +113,8 @@ def hero(c: dict) -> str:
 
 
 def figures(c: dict) -> str:
+    if not c.get("stats"):
+        return ""
     cells = "".join(
         f'<div class="fig"><span class="fig-n">{e(s["value"])}</span><span class="fig-l mono">{e(s["label"])}</span></div>'
         for s in c.get("stats", [])
