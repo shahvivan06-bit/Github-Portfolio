@@ -12,6 +12,7 @@ just to add a project, job, or skill.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import shutil
 from datetime import date
@@ -311,7 +312,16 @@ def contact(c: dict) -> str:
 </section>"""
 
 
+def asset_version() -> str:
+    """Short hash of the CSS/JS so browsers fetch fresh copies after every change."""
+    h = hashlib.sha1()
+    for f in sorted((ROOT / "static").iterdir()):
+        h.update(f.read_bytes())
+    return h.hexdigest()[:10]
+
+
 def page(c: dict) -> str:
+    v = asset_version()
     name = e(c["name"])
     desc = e(c["headline"])
     site = c.get("site_url", "").rstrip("/")
@@ -342,7 +352,7 @@ def page(c: dict) -> str:
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="static/style.css">
+<link rel="stylesheet" href="static/style.css?v={v}">
 </head>
 <body>
 {header(c)}
@@ -360,7 +370,7 @@ def page(c: dict) -> str:
   <span>Built from scratch in Python · Hosted on GitHub Pages</span>
   <a href="#top">Back to top ↑</a>
 </footer>
-<script src="static/script.js"></script>
+<script src="static/script.js?v={v}"></script>
 </body>
 </html>
 """
