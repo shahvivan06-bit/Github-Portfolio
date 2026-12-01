@@ -216,8 +216,15 @@ def skills(c: dict) -> str:
         f'<div class="sk"><p class="mono k">{e(g["group"])}</p><p class="sk-items">{" <i>/</i> ".join(e(x) for x in g["items"])}</p></div>'
         for g in c.get("skills", [])
     )
-    certs = "".join(f"<li>{e(x)}</li>" for x in c.get("certifications", []))
-    honors = "".join(f"<li>{e(x)}</li>" for x in c.get("honors", []))
+    def entry(x, sub_key):
+        # Accept plain strings or {"name": ..., "<sub_key>": ...} objects.
+        if isinstance(x, str):
+            return f"<li><span>{e(x)}</span></li>"
+        sub = f'<span class="mono dim">{e(x[sub_key])}</span>' if x.get(sub_key) else ""
+        return f'<li><span class="entry"><span>{e(x["name"])}</span>{sub}</span></li>'
+
+    certs = "".join(entry(x, "issuer") for x in c.get("certifications", []))
+    honors = "".join(entry(x, "detail") for x in c.get("honors", []))
     return f"""
 <section class="sec wrap" id="skills">
   <div class="sec-side">{label("04", "Skills & recognition")}</div>

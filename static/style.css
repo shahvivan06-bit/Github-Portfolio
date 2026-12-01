@@ -211,3 +211,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .name .line > span { transform: none; }
   .rv { opacity: 1; transform: none; }
 }
+
+/* Certification / honor entries: name + issuer or detail underneath */
+.entry { display: flex; flex-direction: column; gap: 2px; }
+.entry .mono { font-size: .7rem; }
