@@ -217,59 +217,63 @@
         "pdf": "assets/projects/supply-chain-as-a-product/supply-chain-as-a-product-deck.pdf",
         "slides": [
           {
-            "src": "assets/projects/supply-chain-as-a-product/slide-1.jpg",
+            "src": "assets/projects/supply-chain-as-a-product/slide-01.jpg",
             "title": "Title"
           },
           {
-            "src": "assets/projects/supply-chain-as-a-product/slide-2.jpg",
+            "src": "assets/projects/supply-chain-as-a-product/slide-02.jpg",
+            "title": "Meet our team"
+          },
+          {
+            "src": "assets/projects/supply-chain-as-a-product/slide-03.jpg",
             "title": "Agenda"
           },
           {
-            "src": "assets/projects/supply-chain-as-a-product/slide-3.jpg",
+            "src": "assets/projects/supply-chain-as-a-product/slide-04.jpg",
             "title": "Company overview"
           },
           {
-            "src": "assets/projects/supply-chain-as-a-product/slide-4.jpg",
+            "src": "assets/projects/supply-chain-as-a-product/slide-05.jpg",
             "title": "Challenges & objectives"
           },
           {
-            "src": "assets/projects/supply-chain-as-a-product/slide-5.jpg",
+            "src": "assets/projects/supply-chain-as-a-product/slide-06.jpg",
             "title": "Delivery performance"
           },
           {
-            "src": "assets/projects/supply-chain-as-a-product/slide-6.jpg",
+            "src": "assets/projects/supply-chain-as-a-product/slide-07.jpg",
             "title": "Inventory inefficiencies"
           },
           {
-            "src": "assets/projects/supply-chain-as-a-product/slide-7.jpg",
+            "src": "assets/projects/supply-chain-as-a-product/slide-08.jpg",
             "title": "Demand volatility"
           },
           {
-            "src": "assets/projects/supply-chain-as-a-product/slide-8.jpg",
+            "src": "assets/projects/supply-chain-as-a-product/slide-09.jpg",
             "title": "Shipment visibility"
           },
           {
-            "src": "assets/projects/supply-chain-as-a-product/slide-9.jpg",
+            "src": "assets/projects/supply-chain-as-a-product/slide-10.jpg",
             "title": "Financials"
           },
           {
-            "src": "assets/projects/supply-chain-as-a-product/slide-10.jpg",
+            "src": "assets/projects/supply-chain-as-a-product/slide-11.jpg",
             "title": "Proposed solutions"
           },
           {
-            "src": "assets/projects/supply-chain-as-a-product/slide-11.jpg",
+            "src": "assets/projects/supply-chain-as-a-product/slide-12.jpg",
             "title": "Phased rollout strategy"
           },
           {
-            "src": "assets/projects/supply-chain-as-a-product/slide-12.jpg",
+            "src": "assets/projects/supply-chain-as-a-product/slide-13.jpg",
             "title": "Rollout details & expected impact"
           },
           {
-            "src": "assets/projects/supply-chain-as-a-product/slide-13.jpg",
+            "src": "assets/projects/supply-chain-as-a-product/slide-14.jpg",
             "title": "Success metrics (KPIs)"
           },
           {
-            "src": "assets/projects/supply-chain-as-a-product/slide-14.jpg",
+            "src": "assets/projects/supply-chain-as-a-product/slide-15.jpg",
             "title": "Thank you"
           }
         ]
